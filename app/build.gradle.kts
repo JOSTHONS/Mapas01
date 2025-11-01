@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "mx.edu.utng.mdp.doloreshidalgoturismo"
+    namespace = "mx.edu.utng.jdrj.doloreshidalgoturismo"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "mx.edu.utng.mdp.doloreshidalgoturismo"
+        applicationId = "mx.edu.utng.jdrj.doloreshidalgoturismo"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
